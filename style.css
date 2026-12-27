@@ -1,0 +1,34 @@
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; width: 100%; height: 100%; overflow: hidden;
+  background: #080208; color: #fff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+body {
+  background:
+    radial-gradient(ellipse at 50% 43%, rgba(119, 8, 42, .48) 0%, rgba(46, 5, 23, .42) 34%, transparent 68%),
+    radial-gradient(ellipse at 50% 100%, #160711 0%, #070308 70%);
+}
+main {
+  height: 100dvh; display: flex; flex-direction: column; align-items: center;
+  padding: max(24px, env(safe-area-inset-top)) 18px max(18px, env(safe-area-inset-bottom));
+}
+.top { text-align: center; z-index: 2; padding-top: 4px; }
+.eyebrow { color: #ff829e; letter-spacing: .24em; font-size: 10px; font-weight: 750; }
+h1 { margin: 8px 0 5px; font-size: clamp(26px, 7vw, 38px); text-shadow: 0 0 22px #f51c5540; }
+p { margin: 0; color: #e2b2c0; font-size: 13px; }
+#scene {
+  width: min(100%, 560px); flex: 1; min-height: 260px;
+  touch-action: pan-y; position: relative;
+}
+#scene canvas { display: block; width: 100%; height: 100%; }
+.controls { display: flex; gap: 10px; width: min(100%, 420px); }
+button {
+  flex: 1; border: 1px solid #bd4968; border-radius: 999px;
+  padding: 13px 10px; color: white;
+  background: linear-gradient(135deg, #68152fdd, #310c20dd);
+  box-shadow: inset 0 1px 0 #ffffff1c, 0 5px 22px #0005;
+  font-weight: 650; font-size: 13px;
+}
+button:active { transform: scale(.98); background: #721b3b; }
+.hint { color: #c99aaa; font-size: 11px; margin-top: 12px; }
