@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #09030a; color: #fff; font-family: system-ui, -apple-system, sans-serif; }
+body { background: radial-gradient(ellipse at 50% 48%, #3b071b 0%, #160611 43%, #070308 100%); }
+main { height: 100dvh; display: flex; flex-direction: column; align-items: center; padding: max(24px, env(safe-area-inset-top)) 18px max(18px, env(safe-area-inset-bottom)); }
+.top { text-align: center; z-index: 2; }
+.eyebrow { color: #ff829e; letter-spacing: .24em; font-size: 10px; font-weight: 700; }
+h1 { margin: 8px 0 5px; font-size: clamp(26px, 7vw, 38px); }
+p { margin: 0; color: #d7aab8; font-size: 13px; }
+#scene { width: min(100%, 560px); flex: 1; min-height: 260px; touch-action: pan-y; }
+#scene canvas { display: block; width: 100%; height: 100%; }
+.controls { display: flex; gap: 10px; width: min(100%, 420px); }
+button { flex: 1; border: 1px solid #a93c5b; border-radius: 999px; padding: 13px 10px; color: white; background: #4a1028aa; font-weight: 650; font-size: 13px; }
+button:active { transform: scale(.98); background: #721b3b; }
+.hint { color: #b98a9a; font-size: 11px; margin-top: 12px; }
